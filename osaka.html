@@ -1,0 +1,576 @@
+<!doctype html>
+<html lang="zh-TW">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no"
+    />
+    <title>Japan Travel 2026</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600&family=Noto+Sans+TC:wght@300;400;500;700&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+    <link rel="icon" type="image/png" href="./IMG_4102.HEIC" />
+    <link rel="apple-touch-icon" href="./IMG_4102.HEIC" />
+    <link rel="apple-touch-icon" sizes="180x180" href="./IMG_4102.HEIC" />
+
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              "muji-bg": "#F7F5F2",
+              "muji-gray": "#7F7F7F",
+              "muji-dark": "#333333",
+              "muji-accent": "#A68E74",
+              "muji-red": "#B22222",
+            },
+            fontFamily: {
+              sans: ["Noto Sans TC", "Montserrat", "sans-serif"],
+            },
+          },
+        },
+      };
+    </script>
+    <style>
+      body {
+        background-color: #f7f5f2;
+        -webkit-tap-highlight-color: transparent;
+      }
+      .tab-content {
+        display: none;
+        animation: fadeIn 0.3s ease-in-out;
+      }
+      .tab-content.active {
+        display: block;
+      }
+      @keyframes fadeIn {
+        from {
+          opacity: 0;
+          transform: translateY(10px);
+        }
+        to {
+          opacity: 1;
+          transform: translateY(0);
+        }
+      }
+      .no-scrollbar::-webkit-scrollbar {
+        display: none;
+      }
+      .glass-nav {
+        background: rgba(247, 245, 242, 0.9);
+        backdrop-filter: blur(10px);
+        border-top: 1px solid #e5e7eb;
+      }
+      .card {
+        background: white;
+        border-radius: 8px;
+        box-shadow: 0 2px 8px rgba(0, 0, 0, 0.04);
+      }
+    </style>
+  </head>
+  <body class="text-muji-dark pb-24">
+    <header
+      class="sticky top-0 z-50 bg-white border-b border-gray-100 px-6 py-4 flex justify-between items-center"
+    >
+      <div>
+        <h1 class="text-xl font-bold tracking-widest text-muji-dark">
+          OSAKA & KYOTO
+        </h1>
+        <p class="text-xs text-muji-gray">2026.03.31 - 04.05</p>
+      </div>
+      <i class="fa-solid fa-plane-departure text-muji-accent"></i>
+    </header>
+
+    <main class="p-4 max-w-md mx-auto">
+      <section id="plan" class="tab-content active">
+        <h2
+          class="text-sm font-bold mb-4 text-muji-gray tracking-widest uppercase border-l-4 border-muji-accent pl-2"
+        >
+          Itinerary
+        </h2>
+
+        <div class="card p-4 mb-6 border-l-4 border-muji-red">
+          <div class="flex justify-between items-start mb-2">
+            <span class="text-xs bg-muji-red text-white px-2 py-0.5 rounded"
+              >去程</span
+            >
+            <span class="text-xs font-bold text-muji-dark">AirAsia D7378</span>
+          </div>
+          <div class="flex justify-between items-center">
+            <div class="text-center">
+              <p class="text-lg font-bold">15:40</p>
+              <p class="text-[10px] text-muji-gray">TPE</p>
+            </div>
+            <i class="fa-solid fa-arrow-right text-gray-300"></i>
+            <div class="text-center">
+              <p class="text-lg font-bold">19:20</p>
+              <p class="text-[10px] text-muji-gray">KIX</p>
+            </div>
+            <div class="text-right">
+              <p class="text-xs font-medium">03/31 (二)</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="relative border-l-2 border-gray-200 ml-3 pl-6 space-y-8">
+          <div class="relative">
+            <div
+              class="absolute -left-[31px] w-4 h-4 rounded-full bg-muji-accent border-4 border-white"
+            ></div>
+            <h3 class="font-bold text-muji-dark">Day 1 | 3/31</h3>
+            <p class="text-sm text-muji-gray mb-2">抵達關西</p>
+            <div class="card p-3 space-y-2">
+              <div class="flex items-center text-sm">
+                <i class="fa-solid fa-suitcase w-6"></i> 下飛機、入境、領行李
+              </div>
+              <div
+                class="flex items-center text-sm font-medium text-muji-accent"
+              >
+                <i class="fa-solid fa-hotel w-6"></i> Hotel Pivot Check-in
+              </div>
+              <div class="flex items-center text-sm">
+                <i class="fa-solid fa-utensils w-6"></i> 吃宵夜
+              </div>
+            </div>
+          </div>
+
+          <div class="relative">
+            <div
+              class="absolute -left-[31px] w-4 h-4 rounded-full bg-muji-accent border-4 border-white"
+            ></div>
+            <h3 class="font-bold text-muji-dark">Day 2 | 4/1</h3>
+            <p class="text-sm text-muji-gray mb-2">奈良鹿與櫻之舞</p>
+            <div class="card p-3 space-y-3 text-sm">
+              <div class="font-bold text-muji-red">
+                <i class="fa-regular fa-clock"></i> 07:30 早餐與出發
+              </div>
+              <div>奈良公園、冰室神社看櫻花</div>
+              <div class="flex gap-2">
+                <a
+                  href="https://www.google.com/maps/search/奈良公園"
+                  class="text-[10px] border border-gray-300 px-2 py-1 rounded"
+                  >Google Maps</a
+                >
+              </div>
+              <div>傍晚：若草山夕陽 → 難波晚餐</div>
+            </div>
+          </div>
+
+          <div class="relative">
+            <div
+              class="absolute -left-[31px] w-4 h-4 rounded-full bg-muji-accent border-4 border-white"
+            ></div>
+            <h3 class="font-bold text-muji-dark">Day 3 | 4/2</h3>
+            <p class="text-sm text-muji-gray mb-2">移防京都</p>
+            <div class="card p-3 space-y-3 text-sm">
+              <div>08:30 退房往京都</div>
+              <div class="p-2 bg-stone-100 rounded">
+                寄放行李於車站或觀光案內
+              </div>
+              <div>京都御苑、下鴨神社、河合神社</div>
+              <div class="flex items-center text-muji-accent font-medium">
+                <i class="fa-solid fa-spa w-6"></i> 天山之湯 溫泉體驗
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="guide" class="tab-content">
+        <h2
+          class="text-sm font-bold mb-4 text-muji-gray tracking-widest uppercase border-l-4 border-muji-accent pl-2"
+        >
+          Travel Guide
+        </h2>
+        <div class="space-y-6">
+          <article class="card overflow-hidden">
+            <div
+              class="h-32 bg-[url('https://images.unsplash.com/photo-1545569341-9eb8b30979d9?q=80&w=500')] bg-cover bg-center"
+            ></div>
+            <div class="p-4">
+              <h3 class="font-bold text-lg mb-1">清水寺 (Kiyomizu-dera)</h3>
+              <p class="text-xs text-muji-accent mb-2">京都最古老的寺院之一</p>
+              <p class="text-sm leading-relaxed text-gray-600 mb-4">
+                建於 778
+                年，以「清水舞台」聞名。整座大殿未動用一根釘子，僅靠木材嵌合支撐。此外，音羽瀑布的三道泉水分別代表「健康」、「學業」與「姻緣」，切記只能擇一飲用，否則願望不會實現。
+              </p>
+              <iframe
+                class="w-full h-48 rounded"
+                src="https://www.openstreetmap.org/export/embed.html?bbox=135.7820%2C34.9920%2C135.7870%2C34.9960&layer=mapnik"
+              ></iframe>
+            </div>
+          </article>
+
+          <article class="card p-4 border-t-4 border-muji-accent">
+            <h3 class="font-bold mb-2">💡 豆知識：奈良的鹿</h3>
+            <p class="text-sm text-gray-600 italic">
+              奈良公園的鹿並非由人飼養，而是被視為「神之使者」的野生動物。牠們學會點頭不是因為禮貌，而是催促你餵食鹿仙貝的信號喔！
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <section id="wallet" class="tab-content">
+        <h2
+          class="text-sm font-bold mb-4 text-muji-gray tracking-widest uppercase border-l-4 border-muji-accent pl-2"
+        >
+          Wallet
+        </h2>
+
+        <div class="card p-4 mb-4">
+          <div class="flex justify-between items-center mb-4">
+            <span class="text-sm font-medium">匯率設定 1 JPY =</span>
+            <input
+              type="number"
+              id="rateInput"
+              value="0.21"
+              step="0.001"
+              class="w-24 border-b border-gray-300 text-right focus:outline-none focus:border-muji-accent"
+            />
+            <span class="text-sm text-gray-500">TWD</span>
+          </div>
+          <div class="bg-muji-bg p-3 rounded-lg">
+            <input
+              type="text"
+              id="calcInput"
+              placeholder="輸入金額或算式 (如 500+1200)"
+              class="w-full bg-transparent text-lg font-bold focus:outline-none mb-1"
+            />
+            <div class="flex justify-between items-center text-muji-accent">
+              <span id="calcResult" class="text-xs">TWD: 0</span>
+              <button
+                onclick="calculate()"
+                class="text-xs bg-muji-accent text-white px-3 py-1 rounded"
+              >
+                計算
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <div class="card p-4 mb-6">
+          <div class="grid grid-cols-2 gap-2 mb-3">
+            <input
+              type="text"
+              id="itemName"
+              placeholder="項目名稱"
+              class="text-sm border-b p-1 focus:outline-none"
+            />
+            <input
+              type="number"
+              id="itemAmount"
+              placeholder="日幣金額"
+              class="text-sm border-b p-1 focus:outline-none"
+            />
+          </div>
+          <div class="flex justify-between items-center">
+            <label class="cursor-pointer text-muji-gray text-xl px-2">
+              <i class="fa-solid fa-camera"></i>
+              <input
+                type="file"
+                id="itemPhoto"
+                accept="image/*"
+                class="hidden"
+                onchange="previewPhoto(this)"
+              />
+            </label>
+            <div id="photoStatus" class="text-[10px] text-gray-400">
+              未選取照片
+            </div>
+            <button
+              onclick="addExpense()"
+              class="bg-muji-dark text-white text-sm px-6 py-2 rounded-full hover:opacity-90 transition"
+            >
+              記錄支出
+            </button>
+          </div>
+          <canvas id="compressCanvas" class="hidden"></canvas>
+        </div>
+
+        <div id="expenseList" class="space-y-3"></div>
+      </section>
+
+      <section id="lists" class="tab-content">
+        <h2
+          class="text-sm font-bold mb-4 text-muji-gray tracking-widest uppercase border-l-4 border-muji-accent pl-2"
+        >
+          Checklist
+        </h2>
+
+        <div class="card p-4 mb-6">
+          <h3 class="font-bold text-sm mb-3">行前準備 (精簡版)</h3>
+          <div id="prepList" class="grid grid-cols-1 gap-2">
+            <label
+              class="flex items-center space-x-3 text-sm border-b border-gray-50 pb-2"
+            >
+              <input type="checkbox" class="w-4 h-4 accent-muji-accent" />
+              <span>護照、身分證、簽證(App)</span>
+            </label>
+            <label
+              class="flex items-center space-x-3 text-sm border-b border-gray-50 pb-2"
+            >
+              <input type="checkbox" class="w-4 h-4 accent-muji-accent" />
+              <span>日幣現金、信用卡、網卡</span>
+            </label>
+            <label
+              class="flex items-center space-x-3 text-sm border-b border-gray-50 pb-2"
+            >
+              <input type="checkbox" class="w-4 h-4 accent-muji-accent" />
+              <span>轉接頭、行動電源、相機</span>
+            </label>
+            <label
+              class="flex items-center space-x-3 text-sm border-b border-gray-50 pb-2"
+            >
+              <input type="checkbox" class="w-4 h-4 accent-muji-accent" />
+              <span>常備藥、保溫瓶、雨衣</span>
+            </label>
+          </div>
+        </div>
+
+        <div class="card p-4">
+          <h3 class="font-bold text-sm mb-3">個人備忘錄</h3>
+          <textarea
+            id="memoInput"
+            rows="4"
+            class="w-full text-sm p-3 bg-muji-bg rounded-lg focus:outline-none mb-2"
+            placeholder="在此輸入筆記，輸入網址會自動轉連結..."
+          ></textarea>
+          <div id="memoLinks" class="flex flex-wrap gap-2"></div>
+        </div>
+      </section>
+
+      <section id="info" class="tab-content">
+        <h2
+          class="text-sm font-bold mb-4 text-muji-gray tracking-widest uppercase border-l-4 border-muji-accent pl-2"
+        >
+          Emergency & Info
+        </h2>
+        <div class="space-y-4">
+          <div class="card p-4">
+            <h3 class="font-bold text-sm mb-2 text-muji-red">
+              <i class="fa-solid fa-phone"></i> 緊急聯絡
+            </h3>
+            <ul class="text-sm space-y-2">
+              <li class="flex justify-between">
+                <span>警察局</span><span class="font-bold">110</span>
+              </li>
+              <li class="flex justify-between">
+                <span>救護車/消防</span><span class="font-bold">119</span>
+              </li>
+              <li class="flex justify-between">
+                <span>代表處 (大阪)</span><span>06-6443-8481</span>
+              </li>
+            </ul>
+          </div>
+          <div class="card p-4">
+            <h3 class="font-bold text-sm mb-2 text-muji-accent">
+              <i class="fa-solid fa-cloud-sun"></i> 實用連結
+            </h3>
+            <div class="grid grid-cols-2 gap-2">
+              <a
+                href="https://www.jma.go.jp/jma/index.html"
+                class="bg-muji-bg p-2 text-center text-xs rounded"
+                >日本氣象廳</a
+              >
+              <a
+                href="https://vjw-lp.digital.go.jp/zh-hant/"
+                class="bg-muji-bg p-2 text-center text-xs rounded"
+                >Visit Japan Web</a
+              >
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <nav
+      class="fixed bottom-0 left-0 right-0 glass-nav px-2 py-2 flex justify-around items-center z-50"
+    >
+      <button
+        onclick="switchTab('plan')"
+        class="nav-item flex flex-col items-center p-2 text-muji-accent"
+        data-tab="plan"
+      >
+        <i class="fa-solid fa-calendar-days text-xl"></i>
+        <span class="text-[10px] mt-1">PLAN</span>
+      </button>
+      <button
+        onclick="switchTab('guide')"
+        class="nav-item flex flex-col items-center p-2 text-gray-400"
+        data-tab="guide"
+      >
+        <i class="fa-solid fa-map-location-dot text-xl"></i>
+        <span class="text-[10px] mt-1">GUIDE</span>
+      </button>
+      <button
+        onclick="switchTab('wallet')"
+        class="nav-item flex flex-col items-center p-2 text-gray-400"
+        data-tab="wallet"
+      >
+        <i class="fa-solid fa-wallet text-xl"></i>
+        <span class="text-[10px] mt-1">WALLET</span>
+      </button>
+      <button
+        onclick="switchTab('lists')"
+        class="nav-item flex flex-col items-center p-2 text-gray-400"
+        data-tab="lists"
+      >
+        <i class="fa-solid fa-list-check text-xl"></i>
+        <span class="text-[10px] mt-1">LISTS</span>
+      </button>
+      <button
+        onclick="switchTab('info')"
+        class="nav-item flex flex-col items-center p-2 text-gray-400"
+        data-tab="info"
+      >
+        <i class="fa-solid fa-circle-info text-xl"></i>
+        <span class="text-[10px] mt-1">INFO</span>
+      </button>
+    </nav>
+
+    <script>
+      // Tab Switching
+      function switchTab(tabId) {
+        document
+          .querySelectorAll(".tab-content")
+          .forEach((el) => el.classList.remove("active"));
+        document.getElementById(tabId).classList.add("active");
+
+        document.querySelectorAll(".nav-item").forEach((el) => {
+          el.classList.replace("text-muji-accent", "text-gray-400");
+        });
+        document
+          .querySelector(`[data-tab="${tabId}"]`)
+          .classList.replace("text-gray-400", "text-muji-accent");
+        window.scrollTo(0, 0);
+      }
+
+      // Wallet Logic
+      let currentPhotoBase64 = null;
+      const expenses = JSON.parse(
+        localStorage.getItem("trip_expenses") || "[]",
+      );
+
+      function calculate() {
+        const exp = document.getElementById("calcInput").value;
+        const rate = parseFloat(document.getElementById("rateInput").value);
+        try {
+          // Simple calculation using Function instead of eval for safety
+          const total = Function('"use strict";return (' + exp + ")")();
+          document.getElementById("calcResult").innerText =
+            `TWD: ${Math.round(total * rate)}`;
+          return total;
+        } catch (e) {
+          alert("算式格式錯誤");
+          return 0;
+        }
+      }
+
+      function previewPhoto(input) {
+        if (input.files && input.files[0]) {
+          const reader = new FileReader();
+          reader.onload = function (e) {
+            const img = new Image();
+            img.src = e.target.result;
+            img.onload = function () {
+              const canvas = document.getElementById("compressCanvas");
+              const ctx = canvas.getContext("2d");
+              const scale = Math.min(200 / img.width, 200 / img.height);
+              canvas.width = img.width * scale;
+              canvas.height = img.height * scale;
+              ctx.drawImage(img, 0, 0, canvas.width, canvas.height);
+              currentPhotoBase64 = canvas.toDataURL("image/jpeg", 0.7);
+              document.getElementById("photoStatus").innerText = "✅ 已就緒";
+            };
+          };
+          reader.readAsDataURL(input.files[0]);
+        }
+      }
+
+      function addExpense() {
+        const name = document.getElementById("itemName").value;
+        const jpy = parseFloat(document.getElementById("itemAmount").value);
+        const rate = parseFloat(document.getElementById("rateInput").value);
+
+        if (!name || isNaN(jpy)) return alert("請輸入名稱與金額");
+
+        const expense = {
+          id: Date.now(),
+          name,
+          jpy,
+          twd: Math.round(jpy * rate),
+          photo: currentPhotoBase64,
+          date: new Date().toLocaleDateString(),
+        };
+
+        expenses.unshift(expense);
+        localStorage.setItem("trip_expenses", JSON.stringify(expenses));
+        renderExpenses();
+
+        // Clear inputs
+        document.getElementById("itemName").value = "";
+        document.getElementById("itemAmount").value = "";
+        document.getElementById("photoStatus").innerText = "未選取照片";
+        currentPhotoBase64 = null;
+      }
+
+      function renderExpenses() {
+        const list = document.getElementById("expenseList");
+        list.innerHTML = expenses
+          .map(
+            (item) => `
+                <div class="card p-3 flex justify-between items-center">
+                    <div class="flex items-center space-x-3">
+                        ${item.photo ? `<img src="${item.photo}" class="w-12 h-12 rounded object-cover">` : `<div class="w-12 h-12 bg-gray-100 rounded flex items-center justify-center text-gray-400 text-xs">No Pic</div>`}
+                        <div>
+                            <p class="text-sm font-bold">${item.name}</p>
+                            <p class="text-[10px] text-gray-400">${item.date}</p>
+                        </div>
+                    </div>
+                    <div class="text-right">
+                        <p class="text-sm font-bold text-muji-accent">¥${item.jpy}</p>
+                        <p class="text-xs text-gray-400">NT$ ${item.twd}</p>
+                    </div>
+                </div>
+            `,
+          )
+          .join("");
+      }
+
+      // Memo Logic
+      const memoInput = document.getElementById("memoInput");
+      memoInput.value = localStorage.getItem("trip_memo") || "";
+
+      memoInput.addEventListener("input", (e) => {
+        localStorage.setItem("trip_memo", e.target.value);
+        detectLinks(e.target.value);
+      });
+
+      function detectLinks(text) {
+        const urlRegex = /(https?:\/\/[^\s]+)/g;
+        const links = text.match(urlRegex) || [];
+        const container = document.getElementById("memoLinks");
+        container.innerHTML = links
+          .map(
+            (url) => `
+                <a href="${url}" target="_blank" class="text-[10px] bg-white border border-gray-200 px-2 py-1 rounded-full text-muji-accent truncate max-w-[150px]">
+                    <i class="fa-solid fa-link mr-1"></i>快捷連結
+                </a>
+            `,
+          )
+          .join("");
+      }
+
+      // Initial Calls
+      renderExpenses();
+      detectLinks(memoInput.value);
+    </script>
+  </body>
+</html>
